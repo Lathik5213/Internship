@@ -3,7 +3,7 @@ import pandas as pd
 # ==================================
 # 🔹 LOAD ORIGINAL EXCEL FILE
 # ==================================
-input_file = r"D:\GDrive\Data\Codes\EnsparUnits_Data 3-6.xlsx"
+input_file = r"D:\GDrive\Data\Codes\Units_Data 3-6.xlsx"
 df = pd.read_excel(input_file)
 
 print("✅ File loaded")
@@ -48,7 +48,7 @@ print("🧹 After ET & LT range filter:", df.shape)
 # ==================================
 # 🔹 SAVE FINAL CLEANED FILE
 # ==================================
-output_file = r"D:\GDrive\Data\Codes\EnsparUnits_Data 3-6 Cleaned.xlsx"
+output_file = r"D:\GDrive\Data\Codes\Units_Data 3-6 Cleaned.xlsx"
 df.to_excel(output_file, index=False)
 
 print("✅ Final cleaned file saved")
