@@ -3,7 +3,7 @@ import pandas as pd
 # ==================================
 # 🔹 LOAD FILE
 # ==================================
-input_file = r"D:\GDrive\Data\Codes\EnsparUnits_Data 3-6.xlsx"
+input_file = r"D:\GDrive\Data\Codes\Units_Data 3-6.xlsx"
 df = pd.read_excel(input_file)
 
 print("✅ File loaded")
@@ -30,7 +30,7 @@ print("✅ Rows remaining:", df_cleaned.shape[0])
 # ==================================
 # 🔹 SAVE TO NEW FILE
 # ==================================
-output_file = r"D:\GDrive\Data\Codes\EnsparUnits_Data 3-6 Cleaned.xlsx"
+output_file = r"D:\GDrive\Data\Codes\EUnits_Data 3-6 Cleaned.xlsx"
 
 df_cleaned.to_excel(output_file, index=False)
 
