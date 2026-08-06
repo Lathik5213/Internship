@@ -6,7 +6,7 @@ from sklearn.metrics import r2_score, mean_squared_error, mean_absolute_error
 # ==================================
 # 🔹 LOAD DATA
 # ==================================
-file_path = r"C:\Users\lathi\OneDrive\Data\Codes\JCIHistorian_CH1_CH2_WetBulb_RowRemoved_LT10.xlsx"
+file_path = r"C:\Users\lathi\OneDrive\Data\Codes\_CH1_CH2_WetBulb_RowRemoved_LT10.xlsx"
 
 df = pd.read_excel(file_path, sheet_name="CH1_and_WetBulb")
 
