@@ -127,7 +127,7 @@ Generated: {report_time}
 Total Rows in Data: {len(df)}
 
 INPUTS: "wetbulb", "Load%" , "et" , "lt" , "flow" , "delta_t" , "month", "hour"
-SETTINGS: 200 Trees, 25 Depth
+SETTINGS: 100 Trees, 25 Depth
 
 ACCURACY:
 ---------
